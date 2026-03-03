@@ -1,0 +1,27 @@
+@import url('https://fonts.cdnfonts.com/css/libertinus-keyboard');
+@import url('https://fonts.googleapis.com');
+body {
+  background-color: #BDECB6;
+}
+
+ table {
+     border-collapse: collapse;
+     width: 50%;
+ }
+ 
+ th, td {
+  padding: 8px;
+  text-align: center;
+  }
+  
+h1 {
+  color: #6C4675;
+   font-family: 'Libertinus Keyboard', monospace;
+  font-size: 267%;
+}
+p {
+  color: #1B5583;
+  font-family: 'Lobster Two', cursive;
+  font-size: 136%;
+}
+ th:hover {background-color: #A98307}
